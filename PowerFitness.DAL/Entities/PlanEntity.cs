@@ -7,5 +7,6 @@ namespace PowerFitness.DAL.Entities
         public int DurationDays { get; set; }
         public decimal Price { get; set; }
         public bool IsActive { get; set; }
+        public ICollection<MembershipEntity> PlanMembers { get; set; } = default!;
     }
 }

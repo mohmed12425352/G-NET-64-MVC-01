@@ -16,6 +16,13 @@ namespace PowerFitness.DAL.Data.Contexts
             modelBuilder.ApplyConfigurationsFromAssembly(Assembly.GetExecutingAssembly());
         }
 
+        public DbSet<TrainerEntity> Trainers { get; set; }
+        public DbSet<BookingEntity> Bookings { get; set; }
+        public DbSet<CategoryEntity> Categories { get; set; }
+        public DbSet<HealthRecordEntity> HealthRecords { get; set; }
+        public DbSet<MemberEntity> Members { get; set; }
+        public DbSet<MembershipEntity> Memberships { get; set; }
         public DbSet<PlanEntity> Plans { get; set; }
+        public DbSet<SessionEntity> Sessions { get; set; }
     }
 }
